@@ -19,8 +19,8 @@ Account details are stored persistently in a text file (`accounts.txt`) so data 
 
 ## 🖥️ Preview
 
-![Home Page](1.png)
-![Saved data](2.png)
+![Home Page](/public/1.png)
+![Saved data](/public/2.png)
 
 ---
 
